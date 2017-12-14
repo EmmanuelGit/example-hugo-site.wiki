@@ -1,12 +1,12 @@
-Based on [this video](https://www.youtube.com/watch?v=3wkR8GyDODs)
-Get [GIT for Windows](https://git-scm.com/downloads) installed
-Get [HUGO](https://gohugo.io/) installed
-Get a PUBLIC [GitHub](https://github.com) ACCOUNT
-Create a HUGO directory where you need it
-$ ~/Documents/HUGO/
-Create a HUGO SITE directory in it, to host this example web site
-$ ~/Documents/HUGO/example-hugo-site
-Open GitBash in the HUGO SITE directory
+Based on [this video](https://www.youtube.com/watch?v=3wkR8GyDODs)  
+Get [GIT for Windows](https://git-scm.com/downloads) installed  
+Get [HUGO](https://gohugo.io/) installed  
+Get a PUBLIC [GitHub](https://github.com) ACCOUNT  
+Create a HUGO directory where you need it  
+```$ ~/Documents/HUGO/```  
+Create a HUGO SITE directory in it, to host this example web site  
+```$ ~/Documents/HUGO/example-hugo-site```
+Open GitBash in the HUGO SITE directory  
 If required add the proxy for your company in [your config](https://forum.freecodecamp.org/t/git-behind-a-proxy-server/13187)
 	$ git config --global http.proxy http://myproxy.acme.com:80
 GIT Initialize the HUGO SITE directory
