@@ -7,7 +7,7 @@ Based on [this video](https://www.youtube.com/watch?v=3wkR8GyDODs)
 * Create a HUGO SITE directory in it, to host this example web site  
 ```$ ~/Documents/HUGO/example-hugo-site```  
 * Open GitBash in the HUGO SITE directory  
-* If required add the proxy for your company in [your config](https://forum.freecodecamp.org/t/git-behind-a-proxy-server/13187)  
+* If required add the [proxy](https://forum.freecodecamp.org/t/git-behind-a-proxy-server/13187) for your company in your config  
 ```$ git config --global http.proxy http://myproxy.acme.com:80```  
 * GIT Initialize the HUGO SITE directory  
 ```$git init```
