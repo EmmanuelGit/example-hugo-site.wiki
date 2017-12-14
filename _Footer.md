@@ -1,0 +1,1 @@
+GitHub Wiki: Hugo template in GitHub pages                                2017-12-14
