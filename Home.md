@@ -5,8 +5,8 @@ Get a PUBLIC GITHUB ACCOUNT
 Create a HUGO directory where you need it
 Create a HUGO SITE directory in it
 Open GITBASH in the HUGO SITE directory
-Make sure the proxy for DXC are in your config (ref: https://forum.freecodecamp.org/t/git-behind-a-proxy-server/13187)
-	$ git config --global http.proxy http://proxy.gre.hp.com:8080
+Make sure the proxy for your company are in your config (ref: https://forum.freecodecamp.org/t/git-behind-a-proxy-server/13187)
+	$ git config --global http.proxy http://myproxy.acme.com:80
 GIT Initialize the HUGO SITE directory
 	$git init
 Clone the CACTUS HUGO TEMPLATE
