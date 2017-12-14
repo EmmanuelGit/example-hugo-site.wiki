@@ -1,1 +1,1 @@
-Example2
+[Example 2](https://github.com/EmmanuelGit/example-hugo-site/wiki/Example-2)
