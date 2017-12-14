@@ -1,0 +1,57 @@
+Based on [this video](https://www.youtube.com/watch?v=3wkR8GyDODs)
+Get [GIT for Windows](https://git-scm.com/downloads) installed
+Get [HUGO](https://gohugo.io/) installed
+Get a PUBLIC GITHUB ACCOUNT
+Create a HUGO directory where you need it
+Create a HUGO SITE directory in it
+Open GITBASH in the HUGO SITE directory
+Make sure the proxy for DXC are in your config (ref: https://forum.freecodecamp.org/t/git-behind-a-proxy-server/13187)
+	$ git config --global http.proxy http://proxy.gre.hp.com:8080
+GIT Initialize the HUGO SITE directory
+	$git init
+Clone the CACTUS HUGO TEMPLATE
+	git submodule add https://github.com/digitalcraftsman/hugo-cactus-theme.git themes/cactus
+Copy over the example web site to get all file initialised
+	cp themes/cactus/exampleSite/* . -r
+Edit the "new" config.toml with our web site value
+	Change themesDir = "themes"
+	Change 
+			title = "My Manu example web site"
+			theme = "cactus"
+	Change name = "Emmanuel"
+	And whatever else you feel like changing
+Go to the content/post folder
+	$ cd content/post/
+Remove all the post but the first-post.md
+	$rm creating-a-new-theme.md hugoisforlovers.md migrate-from-jekyll.md goisforlovers.md
+Change the first post to final
+	$ notepad content/post/first-post.md
+	Change draft from "true" to "false"
+	ALTERNATIVELY
+	$ hugo undraft content/post/first-post.md
+From GitHub, create a new repo for that project "example-hugo-site"
+Initialize your remote GIT repo path
+	$ git remote add origin https://github.com/EmmanuelGit/example-hugo-site.git
+Initialise your remote GOIT content for that repo
+	$ git status
+	$ git add -all
+	$ git commit -m "First Commit"
+	$ git push -u origin master
+	Enter the username and password of your PUBLIC GITHUB account
+In GitHub, you should now see all these new files
+
+Create the website with HUGO, in the DOCS (local) folder
+We need it in the docs folder to publish through GITHUB
+
+Edit config.toml
+	Add 'publishDir = "docs"' to the file
+Generate the web site
+	$hugo
+You will find a new folder "docs" which contains the web site
+Now let's publish the folder to GITHUB
+	$git status
+	$git add --all
+	$git commit -m "Initial web site"
+	$git push
+Go to GITHUB settings, in the GITHUB pages section, select master branch / docs folder and save
+
