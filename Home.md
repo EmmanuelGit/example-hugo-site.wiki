@@ -27,7 +27,7 @@ Based on [this video](https://www.youtube.com/watch?v=3wkR8GyDODs)
 * Remove all the post but the first-post.md  
 ```$rm creating-a-new-theme.md hugoisforlovers.md migrate-from-jekyll.md goisforlovers.md```
 * Change the first post to final  
-`$ notepad content/post/first-post.md`
+`$ notepad content/post/first-post.md`  
 	Change draft from "true" to "false"  
 	_ALTERNATIVELY_  
 `$ hugo undraft content/post/first-post.md`  
