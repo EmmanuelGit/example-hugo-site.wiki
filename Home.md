@@ -47,6 +47,7 @@ Based on [this video](https://www.youtube.com/watch?v=3wkR8GyDODs)
 
 * Edit config.toml  
 	Add 'publishDir = "docs"' to the file  
+	Edit baseurl so it contains the URL of your example web site `baseurl = "https://emmanuelgit.github.io/example-hugo-site/"`  
 * Generate the web site  
 	`$hugo`
 * You will find a new folder "docs" which contains the web site
